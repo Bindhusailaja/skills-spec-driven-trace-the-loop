@@ -19,13 +19,13 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
-| Feature | |
-| Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Intent | Brief prompt: "Time prior-authorization requests and appeals; flag expedited ones; alert at half the window." |
+| Requirement | 003-FR-016: System MUST alert the supervisor when half a window passes unassigned, and the on-call queue when expedited documents arrive outside business hours |
+| Scenario | 003-US4-AS3: an expedited appeal received at 11:40 p.m. on a Saturday; its clock starts at 11:40 p.m. and the on-call queue is notified |
+| Feature | features/document-triage.feature, "An expedited weekend appeal keeps its original clock" with tags @003-US4-AS3 @003-FR-014 |
+| Code | src/document-triage.js, triageDocument: returns clockStartsAt at receipt time and priority expedited for expedited or urgencyUncertain flags |
+| Evidence | npm run test:bdd -- --tags @003-US4-AS3: 1 scenario (1 passed) |
+| Not proven by the evidence | That the on-call queue is notified when an expedited document arrives outside business hours. The feature and unit tests check only clockStartsAt and priority, not queue notification. |
 
 ## Gaps
 

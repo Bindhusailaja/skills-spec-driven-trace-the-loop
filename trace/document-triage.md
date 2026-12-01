@@ -32,4 +32,4 @@ to check your work.
 - **Scenario with no automated evidence:**
 - **Why it matters:**
 - **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Who could confirm it:** 

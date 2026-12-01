@@ -29,7 +29,7 @@ to check your work.
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:** 
+- **Scenario with no automated evidence:** 003-US1-AS3
+- **Why it matters:** Without testing document splitting, we don't know if multi-document faxes will be reliably separated before routing, which could cause major misroutes to the wrong queue.
+- **Unconfirmed capability:** A document splitting service must exist and be called by the inbound system before triage receives each document.
+- **Who could confirm it:** Engineering lead, Operations Platform** 
